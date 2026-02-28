@@ -1,0 +1,374 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		30A56E7728D604D500F652D9 /* GameOverState.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 30A56E6228D604D500F652D9 /* GameOverState.cpp */; };
+		30A56E7828D604D500F652D9 /* InputManager.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 30A56E6328D604D500F652D9 /* InputManager.cpp */; };
+		30A56E7928D604D500F652D9 /* SplashState.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 30A56E6628D604D500F652D9 /* SplashState.cpp */; };
+		30A56E7A28D604D500F652D9 /* PauseState.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 30A56E6728D604D500F652D9 /* PauseState.cpp */; };
+		30A56E7B28D604D500F652D9 /* StateMachine.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 30A56E6928D604D500F652D9 /* StateMachine.cpp */; };
+		30A56E7C28D604D500F652D9 /* Game.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 30A56E6A28D604D500F652D9 /* Game.cpp */; };
+		30A56E7D28D604D500F652D9 /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 30A56E6B28D604D500F652D9 /* main.cpp */; };
+		30A56E7E28D604D500F652D9 /* AssetManager.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 30A56E6F28D604D500F652D9 /* AssetManager.cpp */; };
+		30A56E7F28D604D500F652D9 /* MainMenuState.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 30A56E7228D604D500F652D9 /* MainMenuState.cpp */; };
+		30A56E8028D604D500F652D9 /* GameState.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 30A56E7328D604D500F652D9 /* GameState.cpp */; };
+		30A56E8928D607A600F652D9 /* libsfml-audio.2.5.1.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 30A56E8428D607A600F652D9 /* libsfml-audio.2.5.1.dylib */; };
+		30A56E8A28D607A600F652D9 /* libsfml-graphics.2.5.1.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 30A56E8528D607A600F652D9 /* libsfml-graphics.2.5.1.dylib */; };
+		30A56E8B28D607A600F652D9 /* libsfml-system.2.5.1.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 30A56E8628D607A600F652D9 /* libsfml-system.2.5.1.dylib */; };
+		30A56E8C28D607A600F652D9 /* libsfml-network.2.5.1.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 30A56E8728D607A600F652D9 /* libsfml-network.2.5.1.dylib */; };
+		30A56E8D28D607A600F652D9 /* libsfml-window.2.5.1.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 30A56E8828D607A600F652D9 /* libsfml-window.2.5.1.dylib */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		30A56E5528D6049F00F652D9 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		30A56E5728D6049F00F652D9 /* Tic-Tac-Toe New */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Tic-Tac-Toe New"; sourceTree = BUILT_PRODUCTS_DIR; };
+		30A56E6128D604D500F652D9 /* AssetManager.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = AssetManager.hpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/AssetManager.hpp"; sourceTree = "<group>"; };
+		30A56E6228D604D500F652D9 /* GameOverState.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = GameOverState.cpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/GameOverState.cpp"; sourceTree = "<group>"; };
+		30A56E6328D604D500F652D9 /* InputManager.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = InputManager.cpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/InputManager.cpp"; sourceTree = "<group>"; };
+		30A56E6428D604D500F652D9 /* SplashState.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = SplashState.hpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/SplashState.hpp"; sourceTree = "<group>"; };
+		30A56E6528D604D500F652D9 /* StateMachine.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = StateMachine.hpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/StateMachine.hpp"; sourceTree = "<group>"; };
+		30A56E6628D604D500F652D9 /* SplashState.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = SplashState.cpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/SplashState.cpp"; sourceTree = "<group>"; };
+		30A56E6728D604D500F652D9 /* PauseState.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = PauseState.cpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/PauseState.cpp"; sourceTree = "<group>"; };
+		30A56E6828D604D500F652D9 /* InputManager.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = InputManager.hpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/InputManager.hpp"; sourceTree = "<group>"; };
+		30A56E6928D604D500F652D9 /* StateMachine.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = StateMachine.cpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/StateMachine.cpp"; sourceTree = "<group>"; };
+		30A56E6A28D604D500F652D9 /* Game.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Game.cpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/Game.cpp"; sourceTree = "<group>"; };
+		30A56E6B28D604D500F652D9 /* main.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = main.cpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/main.cpp"; sourceTree = "<group>"; };
+		30A56E6C28D604D500F652D9 /* GameState.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = GameState.hpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/GameState.hpp"; sourceTree = "<group>"; };
+		30A56E6D28D604D500F652D9 /* GameOverState.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = GameOverState.hpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/GameOverState.hpp"; sourceTree = "<group>"; };
+		30A56E6E28D604D500F652D9 /* MainMenuState.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = MainMenuState.hpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/MainMenuState.hpp"; sourceTree = "<group>"; };
+		30A56E6F28D604D500F652D9 /* AssetManager.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = AssetManager.cpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/AssetManager.cpp"; sourceTree = "<group>"; };
+		30A56E7028D604D500F652D9 /* Game.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Game.hpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/Game.hpp"; sourceTree = "<group>"; };
+		30A56E7128D604D500F652D9 /* State.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = State.hpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/State.hpp"; sourceTree = "<group>"; };
+		30A56E7228D604D500F652D9 /* MainMenuState.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = MainMenuState.cpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/MainMenuState.cpp"; sourceTree = "<group>"; };
+		30A56E7328D604D500F652D9 /* GameState.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = GameState.cpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/GameState.cpp"; sourceTree = "<group>"; };
+		30A56E7428D604D500F652D9 /* PauseState.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = PauseState.hpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/PauseState.hpp"; sourceTree = "<group>"; };
+		30A56E7628D604D500F652D9 /* DEFINITIONS.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = DEFINITIONS.hpp; path = "../../Tic-Tac-Toe/states check/Tic-Tac-Toe/DEFINITIONS.hpp"; sourceTree = "<group>"; };
+		30A56E8428D607A600F652D9 /* libsfml-audio.2.5.1.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-audio.2.5.1.dylib"; path = "../../../../../opt/homebrew/Cellar/sfml/2.5.1_1/lib/libsfml-audio.2.5.1.dylib"; sourceTree = "<group>"; };
+		30A56E8528D607A600F652D9 /* libsfml-graphics.2.5.1.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-graphics.2.5.1.dylib"; path = "../../../../../opt/homebrew/Cellar/sfml/2.5.1_1/lib/libsfml-graphics.2.5.1.dylib"; sourceTree = "<group>"; };
+		30A56E8628D607A600F652D9 /* libsfml-system.2.5.1.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-system.2.5.1.dylib"; path = "../../../../../opt/homebrew/Cellar/sfml/2.5.1_1/lib/libsfml-system.2.5.1.dylib"; sourceTree = "<group>"; };
+		30A56E8728D607A600F652D9 /* libsfml-network.2.5.1.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-network.2.5.1.dylib"; path = "../../../../../opt/homebrew/Cellar/sfml/2.5.1_1/lib/libsfml-network.2.5.1.dylib"; sourceTree = "<group>"; };
+		30A56E8828D607A600F652D9 /* libsfml-window.2.5.1.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-window.2.5.1.dylib"; path = "../../../../../opt/homebrew/Cellar/sfml/2.5.1_1/lib/libsfml-window.2.5.1.dylib"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		30A56E5428D6049F00F652D9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				30A56E8928D607A600F652D9 /* libsfml-audio.2.5.1.dylib in Frameworks */,
+				30A56E8A28D607A600F652D9 /* libsfml-graphics.2.5.1.dylib in Frameworks */,
+				30A56E8B28D607A600F652D9 /* libsfml-system.2.5.1.dylib in Frameworks */,
+				30A56E8C28D607A600F652D9 /* libsfml-network.2.5.1.dylib in Frameworks */,
+				30A56E8D28D607A600F652D9 /* libsfml-window.2.5.1.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		30A56E4E28D6049F00F652D9 = {
+			isa = PBXGroup;
+			children = (
+				30A56E5928D6049F00F652D9 /* Tic-Tac-Toe New */,
+				30A56E5828D6049F00F652D9 /* Products */,
+				30A56E8128D6075E00F652D9 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		30A56E5828D6049F00F652D9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				30A56E5728D6049F00F652D9 /* Tic-Tac-Toe New */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		30A56E5928D6049F00F652D9 /* Tic-Tac-Toe New */ = {
+			isa = PBXGroup;
+			children = (
+				30A56E6F28D604D500F652D9 /* AssetManager.cpp */,
+				30A56E6128D604D500F652D9 /* AssetManager.hpp */,
+				30A56E7628D604D500F652D9 /* DEFINITIONS.hpp */,
+				30A56E6A28D604D500F652D9 /* Game.cpp */,
+				30A56E7028D604D500F652D9 /* Game.hpp */,
+				30A56E6228D604D500F652D9 /* GameOverState.cpp */,
+				30A56E6D28D604D500F652D9 /* GameOverState.hpp */,
+				30A56E7328D604D500F652D9 /* GameState.cpp */,
+				30A56E6C28D604D500F652D9 /* GameState.hpp */,
+				30A56E6328D604D500F652D9 /* InputManager.cpp */,
+				30A56E6828D604D500F652D9 /* InputManager.hpp */,
+				30A56E6B28D604D500F652D9 /* main.cpp */,
+				30A56E7228D604D500F652D9 /* MainMenuState.cpp */,
+				30A56E6E28D604D500F652D9 /* MainMenuState.hpp */,
+				30A56E6728D604D500F652D9 /* PauseState.cpp */,
+				30A56E7428D604D500F652D9 /* PauseState.hpp */,
+				30A56E6628D604D500F652D9 /* SplashState.cpp */,
+				30A56E6428D604D500F652D9 /* SplashState.hpp */,
+				30A56E7128D604D500F652D9 /* State.hpp */,
+				30A56E6928D604D500F652D9 /* StateMachine.cpp */,
+				30A56E6528D604D500F652D9 /* StateMachine.hpp */,
+			);
+			path = "Tic-Tac-Toe New";
+			sourceTree = "<group>";
+		};
+		30A56E8128D6075E00F652D9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				30A56E8428D607A600F652D9 /* libsfml-audio.2.5.1.dylib */,
+				30A56E8528D607A600F652D9 /* libsfml-graphics.2.5.1.dylib */,
+				30A56E8728D607A600F652D9 /* libsfml-network.2.5.1.dylib */,
+				30A56E8628D607A600F652D9 /* libsfml-system.2.5.1.dylib */,
+				30A56E8828D607A600F652D9 /* libsfml-window.2.5.1.dylib */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		30A56E5628D6049F00F652D9 /* Tic-Tac-Toe New */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 30A56E5E28D6049F00F652D9 /* Build configuration list for PBXNativeTarget "Tic-Tac-Toe New" */;
+			buildPhases = (
+				30A56E5328D6049F00F652D9 /* Sources */,
+				30A56E5428D6049F00F652D9 /* Frameworks */,
+				30A56E5528D6049F00F652D9 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Tic-Tac-Toe New";
+			productName = "Tic-Tac-Toe New";
+			productReference = 30A56E5728D6049F00F652D9 /* Tic-Tac-Toe New */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		30A56E4F28D6049F00F652D9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1340;
+				TargetAttributes = {
+					30A56E5628D6049F00F652D9 = {
+						CreatedOnToolsVersion = 13.4.1;
+					};
+				};
+			};
+			buildConfigurationList = 30A56E5228D6049F00F652D9 /* Build configuration list for PBXProject "Tic-Tac-Toe New" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 30A56E4E28D6049F00F652D9;
+			productRefGroup = 30A56E5828D6049F00F652D9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				30A56E5628D6049F00F652D9 /* Tic-Tac-Toe New */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		30A56E5328D6049F00F652D9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				30A56E7828D604D500F652D9 /* InputManager.cpp in Sources */,
+				30A56E8028D604D500F652D9 /* GameState.cpp in Sources */,
+				30A56E7B28D604D500F652D9 /* StateMachine.cpp in Sources */,
+				30A56E7728D604D500F652D9 /* GameOverState.cpp in Sources */,
+				30A56E7C28D604D500F652D9 /* Game.cpp in Sources */,
+				30A56E7E28D604D500F652D9 /* AssetManager.cpp in Sources */,
+				30A56E7D28D604D500F652D9 /* main.cpp in Sources */,
+				30A56E7A28D604D500F652D9 /* PauseState.cpp in Sources */,
+				30A56E7F28D604D500F652D9 /* MainMenuState.cpp in Sources */,
+				30A56E7928D604D500F652D9 /* SplashState.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		30A56E5C28D6049F00F652D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		30A56E5D28D6049F00F652D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		30A56E5F28D6049F00F652D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = /usr/local/include;
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/Cellar/sfml/2.5.1_1/lib,
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		30A56E6028D6049F00F652D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = /usr/local/include;
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/Cellar/sfml/2.5.1_1/lib,
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		30A56E5228D6049F00F652D9 /* Build configuration list for PBXProject "Tic-Tac-Toe New" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30A56E5C28D6049F00F652D9 /* Debug */,
+				30A56E5D28D6049F00F652D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		30A56E5E28D6049F00F652D9 /* Build configuration list for PBXNativeTarget "Tic-Tac-Toe New" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30A56E5F28D6049F00F652D9 /* Debug */,
+				30A56E6028D6049F00F652D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 30A56E4F28D6049F00F652D9 /* Project object */;
+}
